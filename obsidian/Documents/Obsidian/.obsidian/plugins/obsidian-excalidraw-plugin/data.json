@@ -9,8 +9,8 @@
   "libraryFolderPath": "Excalidraw/Libraries",
   "libraryFileName": "local-library",
   "libraryStorageMode": "data-json",
-  "libraryMigrationStatus": "pending",
-  "libraryMigrationSnoozeUntil": 0,
+  "libraryMigrationStatus": "later",
+  "libraryMigrationSnoozeUntil": 1792849713078,
   "cropFolder": "",
   "annotateFolder": "",
   "embedUseExcalidrawFolder": false,
@@ -126,7 +126,7 @@
   "library2": {
     "type": "excalidrawlib",
     "version": 2,
-    "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag2.23.12",
+    "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.27.3",
     "libraryItems": [
       {
         "id": "OSwn9bhWj6lNrNJ7wN8mS",
@@ -169,7 +169,8 @@
             "originalText": "@Bean",
             "autoResize": true,
             "lineHeight": 1.25,
-            "hasTextLink": false
+            "hasTextLink": false,
+            "labelPosition": null
           }
         ],
         "created": 1676132635915

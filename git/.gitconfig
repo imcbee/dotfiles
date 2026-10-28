@@ -59,3 +59,6 @@
   ta = tag -a -m
   unstage = reset --soft HEAD^
   d = difftool --no-symlinks --dir-diff
+
+[credential]
+	helper = osxkeychain

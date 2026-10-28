@@ -37,3 +37,54 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	command rm -f -- "$tmp"
 }
+
+update_all() {
+  # Silence background job tracking so parallel workers don't spam completion notices
+  setopt LOCAL_OPTIONS NO_MONITOR NO_NOTIFY
+
+  local CYAN='\033[1;36m'
+  local RED='\033[1;31m'
+  local GREEN='\033[1;32m'
+  local RESET='\033[0m'
+  local START_TIME=$SECONDS
+
+  log()  { printf "${CYAN}==> %s${RESET}\n" "$1"; }
+  warn() { printf "${RED}==> [Failed] %s${RESET}\n" "$1"; }
+
+  # Clean up helper functions when finished or interrupted
+  trap 'unfunction log warn 2>/dev/null' EXIT INT TERM
+
+  # Authenticate upfront with Touch ID
+  log "Authenticating for administrative tasks..."
+  sudo -v || return 1
+
+  log "Updating Zinit..."
+  zinit self-update || warn "Zinit self-update"
+
+  log "Updating Zinit plugins (parallel)..."
+  zinit update --all --parallel || warn "Zinit plugins"
+
+  log "Updating Homebrew formulae..."
+  brew update || warn "Homebrew update"
+
+  log "Upgrading Homebrew packages..."
+  brew upgrade || warn "Homebrew packages"
+
+  log "Upgrading Homebrew Casks..."
+  brew cu --all --yes || warn "Homebrew Casks"
+
+  log "Cleaning up Homebrew cache..."
+  brew cleanup -s || warn "Homebrew cleanup"
+
+  log "Pulling all git repositories..."
+  eval "pull-all" || warn "Git pull-all"
+
+  log "Returning to home directory..."
+  cd ~ || return 1
+
+  local ELAPSED=$(( SECONDS - START_TIME ))
+  printf "${GREEN}==> All tasks finished in %dm %ds.${RESET}\n" $(( ELAPSED / 60 )) $(( ELAPSED % 60 ))
+
+  # Send macOS notification banner
+  osascript -e 'display notification "All system and repository updates are complete." with title "Maintenance Complete"' 2>/dev/null
+}

@@ -68,7 +68,7 @@ dv.pagePaths('"OMS/MARS-OMS Running Questions"').forEach( line => {
 | ------------------ | ------- | -------- | ------- |
 | [[Ian McBee]]      |         |          |         |
 | [[Isaac Peterson]] |         |          |         |
-| [[Tarek Shah]]     |         |          |         |
+| [[Justin Hahn]]    |         |          |         |
 | [[Dayo Aworunse]]  |         |          |         |
 | [[Steven Glintz]]  |         |          |         |
 
