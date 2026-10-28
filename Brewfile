@@ -1,3 +1,4 @@
+tap "bjarneo/cliamp"
 tap "buo/cask-upgrade", trusted: true
 tap "dldash/core", trusted: true
 tap "jesseduffield/lazydocker"
@@ -24,10 +25,10 @@ brew "berkeley-db"
 brew "black"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # Image format providing lossless and lossy compression for web images
 brew "webp"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Library to render SVG files using Cairo
 brew "librsvg"
 # Console Matrix
@@ -49,7 +50,7 @@ brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
 # Play, record, convert, and stream many audio and video codecs
-brew "ffmpeg-full", link: true
+brew "ffmpeg-full"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # Fuzzy finder with preview window for various command runners including make
@@ -98,6 +99,8 @@ brew "mcat"
 brew "mdfried"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Simple tool to make locally trusted development certificates
+brew "mkcert"
 # FTP client with an advanced user interface
 brew "ncftp"
 # E-mail reader with support for Notmuch, NNTP and much more
@@ -164,6 +167,8 @@ brew "zsh-autosuggestions"
 brew "zsh-history-substring-search"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
+# A retro terminal music player inspired by Winamp 2.x
+brew "bjarneo/cliamp/cliamp", trusted: true
 # A simple terminal UI for docker, written in Go
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
 # A terminal user interface for Spotify
@@ -174,8 +179,6 @@ brew "samtay/tui/tetris", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
 # Menu bar tool to limit maximum charging percentage
 cask "aldente"
-# Chromium based browser
-cask "arc"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
 # Utility to synchronise the brightness of LG UltraFine display(s)
@@ -205,17 +208,10 @@ cask "libreoffice"
 cask "mos"
 # Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
-# Keyboard configurator
-cask "via"
 # All-in-One Java Troubleshooting Tool
 cask "visualvm"
 # Connect to Windows
 cask "windows-app"
 # Gecko based web browser
 cask "zen"
-npm "@mermaid-js/mermaid-cli"
-npm "corepack"
-npm "jsonlint"
-npm "neovim"
-npm "prettier"
-npm "spectaql"
+npm "graphql-schema-utilities"

@@ -69,7 +69,7 @@ alias idea='open -na "/Applications/IntelliJ IDEA.app" --args "$@"'
 # -------------------------------------------------------------------
 dotfiles='~/dotfiles'
 alias dotfiles='cd '$dotfiles''
-alias brewup="brew bundle dump --describe --force --file=~/dotfiles/Brewfile"
+alias brewup="brew bundle dump --no-go --no-cargo --force --file=~/dotfiles/Brewfile"
 
 # -------------------------------------------------------------------
 # air (go)
