@@ -15,14 +15,14 @@ cssclasses:
 >>path does not include OMS/
 >> ```
 > > <br>
-> > 
+> >
 > > # OMS-Tasks
 >> ```dataview
 >>table state, start_date
 >>where type = "task" and file.name != "Task Template" and completed = false
 >> ```
 > > <br>
-> > 
+> >
 > > # Reminders
 >>```dataviewjs
 >>dv.pagePaths('"OMS/Reminders"').forEach(pagePath => {  
@@ -72,7 +72,7 @@ cssclasses:
 >>    text: ""
 >>
 >>```
-> 
+>
 > > [!note|wide-2 min-0] **Commands**
 >> ```button
 >> name Open today's daily note
@@ -104,7 +104,7 @@ cssclasses:
 >>SORT file.mtime DESC
 >>LIMIT 5
 >>```
-> 
+>
 > > [!info] **Recently Created**
 >> ```dataview
 >>  TABLE WITHOUT ID link(file.link, title) as "File", file.ctime AS "Time"

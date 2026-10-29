@@ -16,23 +16,12 @@ aliases:
 
 ---
 
-## Tasks and Dataview
-
 ### Tasks
-
-#### General Tasks
 
 ```tasks
 not done
 tags do not include #OMS-TASK
 path does not include OMS/
-```
-
-#### ATOMS-Tasks
-
-```dataview
-table start_date
-where type = "task" and file.name != "Task Template" and completed = false
 ```
 
 ### Articles to Read
@@ -46,14 +35,6 @@ where type="read" and read=false
 
 ```dataviewjs
 dv.pagePaths('"OMS/Reminders"').forEach( line => {
- dv.paragraph("![["+line+"]]")
-})
-```
-
-### [[MARS-OMS Running Questions]]
-
-```dataviewjs
-dv.pagePaths('"OMS/MARS-OMS Running Questions"').forEach( line => {
  dv.paragraph("![["+line+"]]")
 })
 ```

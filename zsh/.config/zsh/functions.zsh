@@ -68,7 +68,7 @@ update_all() {
   brew update || warn "Homebrew update"
 
   log "Upgrading Homebrew packages..."
-  brew upgrade || warn "Homebrew packages"
+  brew upgrade -y || warn "Homebrew packages"
 
   log "Upgrading Homebrew Casks..."
   brew cu --all --yes || warn "Homebrew Casks"
@@ -84,7 +84,4 @@ update_all() {
 
   local ELAPSED=$(( SECONDS - START_TIME ))
   printf "${GREEN}==> All tasks finished in %dm %ds.${RESET}\n" $(( ELAPSED / 60 )) $(( ELAPSED % 60 ))
-
-  # Send macOS notification banner
-  osascript -e 'display notification "All system and repository updates are complete." with title "Maintenance Complete"' 2>/dev/null
 }
