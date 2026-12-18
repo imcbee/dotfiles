@@ -29,6 +29,9 @@ export PATH="$HOME/scripts:$PATH"
 # terminal-browser
 export PATH="$HOME/.local/bin:$PATH"
 
+# rg
+export RIPGREP_CONFIG_PATH="$HOME/.config/ripgrep/config"
+
 # SDK & Language Version Manager Environments
 [[ -f ~/.asdf/plugins/java/set-java-home.zsh ]] && . ~/.asdf/plugins/java/set-java-home.zsh
 [[ -f ~/.asdf/plugins/golang/set-env.zsh ]] && . ~/.asdf/plugins/golang/set-env.zsh

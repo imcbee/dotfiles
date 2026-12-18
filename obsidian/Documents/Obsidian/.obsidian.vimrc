@@ -101,3 +101,11 @@ vnoremap <Up> <NOP>
 vnoremap <Down> <NOP>
 vnoremap <Left> <NOP>
 vnoremap <Right> <NOP>
+
+" Define Ex commands for Obsidian's history navigation
+exmap back obcommand app:go-back
+exmap forward obcommand app:go-forward
+
+" Map Ctrl+O and Ctrl+I in Normal mode
+nmap <C-o> :back
+nmap <C-i> :forward

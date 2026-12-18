@@ -13,6 +13,7 @@ return {
             },
           },
           files = {
+            follow = true,
             hidden = true, -- Show hidden/dotfiles
             ignored = false, -- Show gitignored files
           },

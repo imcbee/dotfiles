@@ -16,6 +16,14 @@ aliases:
 
 ---
 
+### [[Reminders]]
+
+```dataviewjs
+dv.pagePaths('"OMS/Reminders"').forEach( line => {
+ dv.paragraph("![["+line+"]]")
+})
+```
+
 ### Tasks
 
 ```tasks
@@ -29,14 +37,6 @@ path does not include OMS/
 ```dataview
 table read
 where type="read" and read=false
-```
-
-### [[Reminders]]
-
-```dataviewjs
-dv.pagePaths('"OMS/Reminders"').forEach( line => {
- dv.paragraph("![["+line+"]]")
-})
 ```
 
 ---

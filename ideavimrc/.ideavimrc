@@ -122,3 +122,5 @@ nmap <leader>uz <Action>(ToggleZenMode)
 
 " 2. Define the Which-Key Description
 let g:WhichKeyDesc_ui_zen = "<leader>uz Toggle Zen Mode"
+
+set scrolloff=15

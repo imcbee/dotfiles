@@ -19,13 +19,6 @@ tags:
 _Project:_ OMS
 _Date:_ [[{{date}}]]
 
-## Attendees
-
-```dataview
-list
-where type="person"
-```
-
 ## Reference Links
 
 ```dataview

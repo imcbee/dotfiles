@@ -14,7 +14,6 @@
   "obsidian-banners",
   "highlightr-plugin",
   "code-styler",
-  "cm-editor-syntax-highlight-obsidian",
   "obsidian-advanced-uri",
   "templater-obsidian",
   "obsidian-bible-reference",
@@ -27,9 +26,9 @@
   "omnisearch",
   "obsidian-tasks-plugin",
   "obsidian-plugin-update-tracker",
-  "cm-typewriter-scroll-obsidian",
   "open-tab-settings",
   "print",
   "obsidian-advanced-slides",
-  "mermaid-tools"
+  "mermaid-tools",
+  "obsidian-git"
 ]

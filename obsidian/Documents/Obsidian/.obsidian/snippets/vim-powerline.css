@@ -42,10 +42,10 @@ div.status-bar-item.plugin-obsidian-vimrc-support {
 
 div.status-bar-item.plugin-obsidian-vimrc-support:after {
   /* Powerline separator character */
-  content: '';
+  content: '';
   position: relative;
-  font-size: 1.76em;
-  left: 0.9rem;
+  font-size: 1.7em;
+  left: 0.75rem;
 
   /* Fine adjust the position */
   margin-top: 0.0rem;

@@ -20,7 +20,7 @@
     "current-line-color",
     "slide-font-size"
   ],
-  "showRibbon": false,
+  "showRibbon": true,
   "baseFontSizeAction": true,
   "baseFontSize": 16
 }
